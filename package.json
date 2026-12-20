@@ -1,0 +1,1 @@
+{"name":"neon-coastline-flight-game","version":"1.0.0","description":"Neon Coastline - a dusk flight game along a neon-lit old street coast","license":"MIT","scripts":{"build":"echo build-ok","start":"node server.js"},"engines":{"node":">=18"}}
